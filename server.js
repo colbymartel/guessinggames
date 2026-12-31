@@ -99,8 +99,23 @@ function isSafeJoinUrl(value) {
   }
 }
 
+function originBaseUrl(value) {
+  try {
+    const url = new URL(String(value || ""));
+    if ((url.protocol === "http:" || url.protocol === "https:") && url.hostname && !isLoopbackHost(url.hostname)) {
+      return url.origin;
+    }
+  } catch (_error) {
+    return "";
+  }
+  return "";
+}
+
 function publicBaseUrl(req) {
   if (process.env.PUBLIC_URL) return process.env.PUBLIC_URL.replace(/\/$/, "");
+
+  const fromOrigin = originBaseUrl(req.headers.origin);
+  if (fromOrigin) return fromOrigin;
 
   const protoHeader = req.headers["x-forwarded-proto"];
   const proto = (Array.isArray(protoHeader) ? protoHeader[0] : protoHeader || "http")
@@ -110,7 +125,10 @@ function publicBaseUrl(req) {
   const host = String(hostHeader).split(",")[0].trim();
   const hostname = host.split(":")[0];
   if (hostname && !isLoopbackHost(hostname) && hostname !== "0.0.0.0") {
-    return `${proto}://${host.includes(":") ? host : `${hostname}:${PORT}`}`;
+    const defaultPort = proto === "https" ? "443" : "80";
+    if (host.includes(":")) return `${proto}://${host}`;
+    if (String(PORT) === defaultPort || process.env.NODE_ENV === "production") return `${proto}://${hostname}`;
+    return `${proto}://${hostname}:${PORT}`;
   }
   return `http://${lanIPv4()}:${PORT}`;
 }

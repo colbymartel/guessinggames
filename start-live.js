@@ -81,6 +81,18 @@ function ensureDependencies() {
 }
 
 async function main() {
+  if (process.env.PORT) {
+    const child = spawn(process.execPath, ["server.js"], {
+      cwd: ROOT,
+      env: process.env,
+      stdio: "inherit",
+    });
+    child.on("exit", (code) => {
+      process.exit(code || 0);
+    });
+    return;
+  }
+
   const running = await findRunningPort();
   if (running) {
     const info = await fetchInfo(running);

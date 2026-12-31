@@ -1,7 +1,9 @@
 (() => {
   const LETTERS = ["A", "B", "C", "D"];
   const CLASSES = ["a", "b", "c", "d"];
-  const SERVER_DOWN = "The live game server is not running yet. Keep this folder open in VS Code, then refresh this page.";
+  function serverDownMessage() {
+    return GuessingGamesLive.serverDownMessage();
+  }
 
   let socket = null;
   const views = {
@@ -187,7 +189,7 @@
   function sendAuth(password, token) {
     socket.timeout(2000).emit("host:auth", { password, token }, (err, result) => {
       if (err) {
-        setError("authError", SERVER_DOWN);
+        setError("authError", serverDownMessage());
         return;
       }
       if (!result || !result.ok) {
@@ -215,7 +217,7 @@
       if (token) auth(null, token);
     });
     socket.on("connect_error", () => {
-      if (!socket.connected) setError("authError", SERVER_DOWN);
+      if (!socket.connected) setError("authError", serverDownMessage());
     });
     return socket;
   }
@@ -224,7 +226,7 @@
     let origin = await GuessingGamesLive.ready;
     if (!origin) origin = await GuessingGamesLive.rediscover();
     if (!ensureSocket(origin)) {
-      setError("authError", SERVER_DOWN);
+      setError("authError", serverDownMessage());
       return;
     }
     if (socket.connected) {
@@ -242,7 +244,7 @@
       socket.connect();
     });
     if (!connected) {
-      setError("authError", SERVER_DOWN);
+      setError("authError", serverDownMessage());
       return;
     }
     sendAuth(password, token);
@@ -282,6 +284,6 @@
   });
 
   GuessingGamesLive.ready.then((origin) => {
-    if (!ensureSocket(origin)) setError("authError", SERVER_DOWN);
+    if (!ensureSocket(origin)) setError("authError", serverDownMessage());
   });
 })();

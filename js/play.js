@@ -1,7 +1,9 @@
 (() => {
   const LETTERS = ["A", "B", "C", "D"];
   const CLASSES = ["a", "b", "c", "d"];
-  const SERVER_DOWN = "The live game server is not running yet. Keep this folder open in VS Code, then refresh this page.";
+  function serverDownMessage() {
+    return GuessingGamesLive.serverDownMessage();
+  }
   let socket = null;
 
   const views = {
@@ -169,7 +171,7 @@
     });
     socket.on("connect_error", () => {
       if (!socket.connected) {
-        document.getElementById("joinError").textContent = SERVER_DOWN;
+        document.getElementById("joinError").textContent = serverDownMessage();
       }
     });
     return socket;
@@ -181,7 +183,7 @@
     let origin = await GuessingGamesLive.ready;
     if (!origin) origin = await GuessingGamesLive.rediscover();
     if (!ensureSocket(origin)) {
-      document.getElementById("joinError").textContent = SERVER_DOWN;
+      document.getElementById("joinError").textContent = serverDownMessage();
       return;
     }
     if (!socket.connected) {
@@ -195,13 +197,13 @@
         socket.connect();
       });
       if (!connected) {
-        document.getElementById("joinError").textContent = SERVER_DOWN;
+        document.getElementById("joinError").textContent = serverDownMessage();
         return;
       }
     }
     socket.timeout(2000).emit("player:join", { nickname }, (err, result) => {
       if (err) {
-        document.getElementById("joinError").textContent = SERVER_DOWN;
+        document.getElementById("joinError").textContent = serverDownMessage();
         return;
       }
       if (!result || !result.ok) {
@@ -217,7 +219,7 @@
 
   GuessingGamesLive.ready.then((origin) => {
     if (!ensureSocket(origin)) {
-      document.getElementById("joinError").textContent = SERVER_DOWN;
+      document.getElementById("joinError").textContent = serverDownMessage();
     }
   });
 })();

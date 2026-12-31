@@ -12,12 +12,30 @@
     return host === "localhost" || host === "127.0.0.1" || host === "::1";
   }
 
+  function isPrivateHost(host) {
+    return (
+      isLoopbackHost(host) ||
+      /^192\.168\./.test(host) ||
+      /^10\./.test(host) ||
+      /^172\.(1[6-9]|2\d|3[0-1])\./.test(host)
+    );
+  }
+
+  function serverDownMessage() {
+    if (location.protocol === "file:" || isPrivateHost(pageHost())) {
+      return "The live game server is not running yet. Keep this folder open in VS Code, then refresh this page.";
+    }
+    return "The live game server is not available on this website.";
+  }
+
   function candidates() {
     const list = [];
     if (location.protocol === "http:" || location.protocol === "https:") {
       list.push(location.origin);
     }
     const host = pageHost();
+    // A public website must use its own game server. Do not look for a Mac or local ports.
+    if (!isPrivateHost(host)) return [...new Set(list)];
     for (const port of [3000, 3001, 3002]) {
       list.push(`http://${host}:${port}`);
       // Phones must keep talking to the Mac they opened. Loopback on a phone is the phone itself.
@@ -106,5 +124,6 @@
     rediscover,
     gameOrigin,
     gameUrl,
+    serverDownMessage,
   };
 })();
