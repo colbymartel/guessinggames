@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Join | Guessing Games Live</title>
+  <meta property="og:title" content="Guessing Games Live">
+  <meta property="og:image" content="/og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="play-body">
+  <header class="topbar">
+    <a class="brand" href="play.html">
+      <span class="brand-mark">GG</span>
+      GuessingGames
+      <span class="brand-domain">.com</span>
+    </a>
+    <div class="top-right">
+      <div class="live-pill">LIVE</div>
+    </div>
+  </header>
+
+  <main>
+    <section id="joinView">
+      <div class="eyebrow">Player</div>
+      <h1>Join the game</h1>
+      <p class="subtitle">Pick a nickname and wait for the host to start.</p>
+      <div class="card center">
+        <form id="joinForm" class="field">
+          <label for="nickname">Nickname</label>
+          <input id="nickname" name="nickname" maxlength="16" autocomplete="nickname" required>
+          <button class="primary-btn" type="submit">Join</button>
+        </form>
+        <p class="error" id="joinError"></p>
+      </div>
+    </section>
+
+    <section id="waitView" class="hidden">
+      <div class="eyebrow">You're in</div>
+      <h1 id="waitName">Nickname</h1>
+      <p class="subtitle play-wait" id="waitMessage">Waiting for the host to start…</p>
+      <div class="card center">
+        <div class="card-label">Players joined</div>
+        <div class="player-count" id="waitCount">1</div>
+      </div>
+    </section>
+
+    <section id="answerView" class="hidden">
+      <div class="question-meta">
+        <div class="count" id="playMeta">Question 1</div>
+        <div class="timer" id="playTimer" style="font-size: 28px;">10</div>
+      </div>
+      <p class="subtitle" id="playHint">Look at the host screen, then tap your answer.</p>
+      <div class="play-options" id="playOptions"></div>
+    </section>
+
+    <section id="resultView" class="hidden">
+      <div class="result-banner wait" id="resultBanner">Locked in</div>
+      <p class="subtitle" id="resultDetail">Waiting for the rest of the answers…</p>
+      <div class="card center">
+        <div class="card-label">Your score</div>
+        <div class="player-count" id="resultScore">0</div>
+      </div>
+    </section>
+
+    <section id="boardView" class="hidden">
+      <div class="eyebrow">Leaderboard</div>
+      <h1>Top 10</h1>
+      <p class="subtitle" id="playBoardSubtitle">See the host screen for the full board.</p>
+      <div class="card">
+        <table class="leaderboard">
+          <thead>
+            <tr><th>Rank</th><th>Player</th><th class="score">Points</th></tr>
+          </thead>
+          <tbody id="playBoardBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/live-origin.js?v=lan"></script>
+  <script src="js/play.js?v=lan"></script>
+</body>
+</html>

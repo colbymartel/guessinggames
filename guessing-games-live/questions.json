@@ -1,0 +1,290 @@
+[
+  {
+    "category": "Geography",
+    "question": "What is the capital of France?",
+    "options": ["Paris", "Lyon", "Marseille", "Nice"],
+    "answer": 0
+  },
+  {
+    "category": "Geography",
+    "question": "What is the capital of Australia?",
+    "options": ["Sydney", "Melbourne", "Canberra", "Perth"],
+    "answer": 2
+  },
+  {
+    "category": "Geography",
+    "question": "Which is the largest ocean on Earth?",
+    "options": ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean", "Pacific Ocean"],
+    "answer": 3
+  },
+  {
+    "category": "Geography",
+    "question": "On which continent is Egypt?",
+    "options": ["Asia", "Africa", "Europe", "South America"],
+    "answer": 1
+  },
+  {
+    "category": "Geography",
+    "question": "What is the capital of Japan?",
+    "options": ["Osaka", "Kyoto", "Tokyo", "Nagoya"],
+    "answer": 2
+  },
+  {
+    "category": "Geography",
+    "question": "Which country is the largest by land area?",
+    "options": ["Canada", "China", "United States", "Russia"],
+    "answer": 3
+  },
+  {
+    "category": "Geography",
+    "question": "Mount Everest is part of which mountain range?",
+    "options": ["Andes", "Alps", "Himalayas", "Rockies"],
+    "answer": 2
+  },
+  {
+    "category": "Geography",
+    "question": "The Great Barrier Reef lies off the coast of which country?",
+    "options": ["Australia", "Indonesia", "Philippines", "Fiji"],
+    "answer": 0
+  },
+  {
+    "category": "Geography",
+    "question": "What is the capital of Canada?",
+    "options": ["Toronto", "Vancouver", "Montreal", "Ottawa"],
+    "answer": 3
+  },
+  {
+    "category": "Geography",
+    "question": "Which U.S. state is the largest by area?",
+    "options": ["Texas", "California", "Alaska", "Montana"],
+    "answer": 2
+  },
+  {
+    "category": "Geography",
+    "question": "The Amazon rainforest is mainly located in which country?",
+    "options": ["Peru", "Brazil", "Colombia", "Venezuela"],
+    "answer": 1
+  },
+  {
+    "category": "Geography",
+    "question": "What is the capital of Italy?",
+    "options": ["Milan", "Venice", "Naples", "Rome"],
+    "answer": 3
+  },
+  {
+    "category": "Geography",
+    "question": "Which desert is the largest hot desert in the world?",
+    "options": ["Gobi", "Sahara", "Kalahari", "Mojave"],
+    "answer": 1
+  },
+  {
+    "category": "Geography",
+    "question": "The river that runs through London is the…",
+    "options": ["Seine", "Thames", "Danube", "Rhine"],
+    "answer": 1
+  },
+  {
+    "category": "Geography",
+    "question": "What is the capital of Egypt?",
+    "options": ["Alexandria", "Giza", "Cairo", "Luxor"],
+    "answer": 2
+  },
+  {
+    "category": "Geography",
+    "question": "The Andes mountains are on which continent?",
+    "options": ["North America", "Africa", "Asia", "South America"],
+    "answer": 3
+  },
+  {
+    "category": "Geography",
+    "question": "What is the capital of Spain?",
+    "options": ["Barcelona", "Madrid", "Seville", "Valencia"],
+    "answer": 1
+  },
+  {
+    "category": "Geography",
+    "question": "Which country is home to the city of Marrakech?",
+    "options": ["Morocco", "Algeria", "Tunisia", "Egypt"],
+    "answer": 0
+  },
+  {
+    "category": "Geography",
+    "question": "What is the capital of Germany?",
+    "options": ["Munich", "Hamburg", "Berlin", "Frankfurt"],
+    "answer": 2
+  },
+  {
+    "category": "Geography",
+    "question": "Which ocean lies between Africa and Australia?",
+    "options": ["Atlantic Ocean", "Pacific Ocean", "Indian Ocean", "Southern Ocean"],
+    "answer": 2
+  },
+  {
+    "category": "Geography",
+    "question": "What is the capital of South Korea?",
+    "options": ["Busan", "Seoul", "Incheon", "Daegu"],
+    "answer": 1
+  },
+  {
+    "category": "Geography",
+    "question": "The smallest country in the world is…",
+    "options": ["Monaco", "San Marino", "Vatican City", "Liechtenstein"],
+    "answer": 2
+  },
+  {
+    "category": "Geography",
+    "question": "What is the capital of Brazil?",
+    "options": ["Rio de Janeiro", "São Paulo", "Brasília", "Salvador"],
+    "answer": 2
+  },
+  {
+    "category": "Geography",
+    "question": "Which country is shaped like a boot?",
+    "options": ["Greece", "Italy", "Portugal", "Croatia"],
+    "answer": 1
+  },
+  {
+    "category": "Movies & TV",
+    "question": "Who played Jack Dawson in Titanic?",
+    "options": ["Brad Pitt", "Leonardo DiCaprio", "Matt Damon", "Tom Cruise"],
+    "answer": 1
+  },
+  {
+    "category": "Movies & TV",
+    "question": "What is the name of the wizarding school in Harry Potter?",
+    "options": ["Durmstrang", "Beauxbatons", "Hogwarts", "Ilvermorny"],
+    "answer": 2
+  },
+  {
+    "category": "Movies & TV",
+    "question": "Who lives in a pineapple under the sea?",
+    "options": ["Patrick Star", "SpongeBob SquarePants", "Squidward", "Mr. Krabs"],
+    "answer": 1
+  },
+  {
+    "category": "Movies & TV",
+    "question": "In Friends, what is the name of the coffee shop the friends visit?",
+    "options": ["Central Perk", "Monk's Café", "MacLaren's", "The Peach Pit"],
+    "answer": 0
+  },
+  {
+    "category": "Movies & TV",
+    "question": "Who directed Jurassic Park?",
+    "options": ["James Cameron", "George Lucas", "Steven Spielberg", "Ridley Scott"],
+    "answer": 2
+  },
+  {
+    "category": "Movies & TV",
+    "question": "In Star Wars, who is Luke Skywalker's father?",
+    "options": ["Obi-Wan Kenobi", "Darth Vader", "Yoda", "Han Solo"],
+    "answer": 1
+  },
+  {
+    "category": "Movies & TV",
+    "question": "What city does Batman protect?",
+    "options": ["Metropolis", "Star City", "Gotham City", "Central City"],
+    "answer": 2
+  },
+  {
+    "category": "Movies & TV",
+    "question": "Which movie features the song \"Let It Go\"?",
+    "options": ["Tangled", "Frozen", "Moana", "Encanto"],
+    "answer": 1
+  },
+  {
+    "category": "Movies & TV",
+    "question": "Who played Forrest Gump?",
+    "options": ["Tom Hanks", "Robin Williams", "Bill Murray", "Kevin Costner"],
+    "answer": 0
+  },
+  {
+    "category": "Movies & TV",
+    "question": "In The Lion King, what is Simba's father's name?",
+    "options": ["Scar", "Mufasa", "Rafiki", "Zazu"],
+    "answer": 1
+  },
+  {
+    "category": "Movies & TV",
+    "question": "Which show is set in the town of Hawkins, Indiana?",
+    "options": ["Riverdale", "Stranger Things", "The Vampire Diaries", "Pretty Little Liars"],
+    "answer": 1
+  },
+  {
+    "category": "Movies & TV",
+    "question": "What is Iron Man's real name?",
+    "options": ["Steve Rogers", "Bruce Banner", "Tony Stark", "Peter Parker"],
+    "answer": 2
+  },
+  {
+    "category": "Movies & TV",
+    "question": "Which movie features a DeLorean time machine?",
+    "options": ["Back to the Future", "The Terminator", "Bill & Ted's Excellent Adventure", "Hot Tub Time Machine"],
+    "answer": 0
+  },
+  {
+    "category": "Movies & TV",
+    "question": "In Toy Story, what is the cowboy doll's name?",
+    "options": ["Buzz", "Woody", "Jessie", "Rex"],
+    "answer": 1
+  },
+  {
+    "category": "Movies & TV",
+    "question": "Who played the Joker in The Dark Knight?",
+    "options": ["Jack Nicholson", "Joaquin Phoenix", "Heath Ledger", "Jared Leto"],
+    "answer": 2
+  },
+  {
+    "category": "Movies & TV",
+    "question": "What is the name of the kingdom in Frozen?",
+    "options": ["Arendelle", "Corona", "DunBroch", "Atlantica"],
+    "answer": 0
+  },
+  {
+    "category": "Movies & TV",
+    "question": "Which Marvel hero carries a vibranium shield?",
+    "options": ["Thor", "Iron Man", "Captain America", "Black Panther"],
+    "answer": 2
+  },
+  {
+    "category": "Movies & TV",
+    "question": "What is the paper company in the U.S. version of The Office?",
+    "options": ["Initech", "Dunder Mifflin", "Wernham Hogg", "Sterling Cooper"],
+    "answer": 1
+  },
+  {
+    "category": "Movies & TV",
+    "question": "In Finding Nemo, what kind of fish is Nemo?",
+    "options": ["Blue tang", "Clownfish", "Goldfish", "Angelfish"],
+    "answer": 1
+  },
+  {
+    "category": "Movies & TV",
+    "question": "Who is the villain in The Lion King?",
+    "options": ["Jafar", "Scar", "Hades", "Gaston"],
+    "answer": 1
+  },
+  {
+    "category": "Movies & TV",
+    "question": "What is the name of the hobbit played by Elijah Wood?",
+    "options": ["Samwise", "Bilbo", "Frodo", "Pippin"],
+    "answer": 2
+  },
+  {
+    "category": "Movies & TV",
+    "question": "Which sitcom is set in a New York apartment and features six friends?",
+    "options": ["Seinfeld", "Friends", "How I Met Your Mother", "The Big Bang Theory"],
+    "answer": 1
+  },
+  {
+    "category": "Movies & TV",
+    "question": "In The Wizard of Oz, what does Dorothy follow?",
+    "options": ["A rainbow", "The yellow brick road", "A river", "A map"],
+    "answer": 1
+  },
+  {
+    "category": "Movies & TV",
+    "question": "What is the name of Shrek's donkey companion?",
+    "options": ["Donkey", "Puss", "Dragon", "Farquaad"],
+    "answer": 0
+  }
+]
